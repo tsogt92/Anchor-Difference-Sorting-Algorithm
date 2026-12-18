@@ -42,7 +42,7 @@ function anchorDifferenceSort(numbers) {
     return result;
 }
 
-// Generate 1,000 random numbers
+// Generate 1,000 random numbers.
 const numbers = Array.from(
     { length: 1000 },
     () => Math.floor(Math.random() * 2001) - 1000
