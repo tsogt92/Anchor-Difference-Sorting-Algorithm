@@ -1,0 +1,11 @@
+* {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #333;
+}
