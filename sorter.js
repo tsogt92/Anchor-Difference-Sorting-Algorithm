@@ -42,16 +42,16 @@ function anchorDifferenceSort(numbers) {
     return result;
 }
 
-// Generate 1,000 random numbers.
+// Generate 10,000 random numbers.
 const numbers = Array.from(
-    { length: 1000 },
-    () => Math.floor(Math.random() * 2001) - 1000
+    { length: 10000 },
+    () => Math.floor(Math.random() * 20001) - 10000
 );
 
-// Sort using ADS
+// Sort using ADS.
 const sorted = anchorDifferenceSort(numbers);
 
-// Display both lists
+// Display both lists.
 document.getElementById("old-list").textContent =
     numbers.join(", ");
 
